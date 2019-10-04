@@ -22,14 +22,14 @@ econ_summaries_precut = soup.find_all(class_='feed-post-body-resumo')
 econ_links_precut = soup.find_all(class_='feed-post-link gui-color-primary gui-color-hover')
 econ_datetime_precut = soup.find_all(class_='feed-post-datetime')
 
-# Creates list for data
+# Creates lists for data
 econ_titles =[]
 econ_summaries = []
 econ_links = []
 econ_datetime = []
 econ_timecollected = []
 
-
+# fills time collected list
 for i in range(len(econ_titles_precut)):
         econ_timecollected.append(now.strftime("%m/%d/%Y %H:%M:%S"))
 
